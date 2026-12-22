@@ -946,7 +946,7 @@ Label Mapping
 ## Repository Structure
 
 ```text
-뉴스 기사 레이블 복구 해커톤/
+뉴스 기사 레이블 복구/
 │
 ├── README.md
 │
